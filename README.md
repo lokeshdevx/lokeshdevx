@@ -73,6 +73,17 @@ With experience across frontend and backend development, I enjoy working through
 
 ## 📊 GitHub Overview
 
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshdevx&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lokeshdevx&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshdevx&layout=compact&theme=transparent&hide_border=true" width="49%" />
+</p>
+
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lokeshdevx&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshdevx&layout=compact&hide_border=true&theme=transparent" />
