@@ -38,420 +38,73 @@ My interests extend beyond traditional web development. I'm exploring the evolvi
 > I don't just focus on writing code. I focus on understanding problems, building solutions, and continuously evolving as an engineer.
 
 ---
-
 # ⚡ Technology & Development Ecosystem
 
-<p align="center">
-  <i>Exploring, engineering, and building across the modern software ecosystem.</i>
+### 🌐 Frontend & Web
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux" />
 </p>
-
-### 🌐 Web Development
-
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs" alt="React and Next.js" /><br/>
-      React · Next.js
-    </td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=js,ts" alt="JavaScript and TypeScript" /><br/>
-      JavaScript · TypeScript
-    </td>
-  </tr>
-  <tr>
-    <td><b>UI & Styling</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,tailwind" alt="HTML CSS Tailwind" /><br/>
-      HTML5 · CSS3 · Tailwind CSS
-    </td>
-  </tr>
-  <tr>
-    <td><b>State Management</b></td>
-    <td>Redux · Zustand</td>
-  </tr>
-  <tr>
-    <td><b>Web Technologies</b></td>
-    <td>SSR · SSG · SPA · PWA · Responsive Design · SEO · Accessibility</td>
-  </tr>
-</table>
 
 ### 📱 Mobile Development
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Cross-Platform</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react" alt="React" /><br/>
-      React Native
-    </td>
-  </tr>
-  <tr>
-    <td><b>Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=expo,js,ts" alt="Expo JavaScript TypeScript" /><br/>
-      Expo · JavaScript · TypeScript
-    </td>
-  </tr>
-  <tr>
-    <td><b>Platforms</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=android,apple" alt="Android and Apple" /><br/>
-      Android · iOS
-    </td>
-  </tr>
-  <tr>
-    <td><b>Concepts</b></td>
-    <td>Mobile UI · Navigation · Native Integrations · App Lifecycle · Performance Optimization</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,expo,android,apple" />
+</p>
 
 ### 🖥️ Desktop Development
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Frameworks</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=tauri,electron" alt="Tauri and Electron" /><br/>
-      Tauri · Electron
-    </td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=rust,js,ts" alt="Rust JavaScript TypeScript" /><br/>
-      Rust · JavaScript · TypeScript
-    </td>
-  </tr>
-  <tr>
-    <td><b>Platforms</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=windows,apple,linux" alt="Windows macOS Linux" /><br/>
-      Windows · macOS · Linux
-    </td>
-  </tr>
-  <tr>
-    <td><b>Concepts</b></td>
-    <td>Cross-Platform Apps · System Utilities · Native Integration · Local-First Software · Packaging & Distribution</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=tauri,electron,rust,windows,apple,linux" />
+</p>
 
-### ⚙️ Backend & API Engineering
+### ⚙️ Backend & APIs
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Runtime</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /><br/>
-      Node.js
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frameworks</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=express" alt="Express" /><br/>
-      Express.js
-    </td>
-  </tr>
-  <tr>
-    <td><b>API Technologies</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=graphql" alt="GraphQL" /><br/>
-      REST · GraphQL · Apollo
-    </td>
-  </tr>
-  <tr>
-    <td><b>Architecture</b></td>
-    <td>API Design · Middleware · Authentication · Authorization · Webhooks · Background Jobs · Event-Driven Systems</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,apollo" />
+</p>
 
-### 🗄️ Databases & Data Systems
+### 🗄️ Databases & Storage
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB PostgreSQL" /><br/>
-      MongoDB · PostgreSQL
-    </td>
-  </tr>
-  <tr>
-    <td><b>Caching</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=redis" alt="Redis" /><br/>
-      Redis
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data Engineering</b></td>
-    <td>Data Modeling · Schema Design · Query Optimization · Indexing · Caching · Data Integrity · Migrations</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
+</p>
 
-### 🤖 Artificial Intelligence & Machine Learning
+### 🤖 AI & Machine Learning
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies & Concepts</b></td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=python" alt="Python" /><br/>
-      Python
-    </td>
-  </tr>
-  <tr>
-    <td><b>Generative AI</b></td>
-    <td>LLMs · Generative AI · AI APIs · Prompt Engineering</td>
-  </tr>
-  <tr>
-    <td><b>AI Applications</b></td>
-    <td>AI Integration · Intelligent Data Processing · AI Assistants · AI-powered Products</td>
-  </tr>
-  <tr>
-    <td><b>Machine Learning</b></td>
-    <td>Computer Vision · Image Processing · Model Integration · ML Fundamentals</td>
-  </tr>
-  <tr>
-    <td><b>Knowledge Systems</b></td>
-    <td>Embeddings · Semantic Search · Retrieval-Augmented Generation (RAG)</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,opencv,pytorch,tensorflow" />
+</p>
 
-### 🧠 AI Agents & Agentic Systems
+### 🧠 AI Agents & Automation
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies & Concepts</b></td>
-  </tr>
-  <tr>
-    <td><b>Agent Systems</b></td>
-    <td>AI Agents · Agentic Workflows · Autonomous Task Execution</td>
-  </tr>
-  <tr>
-    <td><b>Agent Capabilities</b></td>
-    <td>Tool Calling · Function Execution · Context Awareness · Memory Systems</td>
-  </tr>
-  <tr>
-    <td><b>Orchestration</b></td>
-    <td>Multi-Step Reasoning · Agent Orchestration · Multi-Agent Systems</td>
-  </tr>
-  <tr>
-    <td><b>Automation</b></td>
-    <td>AI Workflow Automation · Decision Workflows · Human-in-the-Loop Systems</td>
-  </tr>
-  <tr>
-    <td><b>Exploration</b></td>
-    <td>Intelligent Assistants · AI Workflows · Agentic Applications</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,openai,githubactions" />
+</p>
 
-### 🔄 Automation & Workflow Engineering
+### ☁️ Cloud & Infrastructure
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies & Concepts</b></td>
-  </tr>
-  <tr>
-    <td><b>Automation</b></td>
-    <td>Workflow Automation · Process Automation · Task Automation</td>
-  </tr>
-  <tr>
-    <td><b>Integration</b></td>
-    <td>API Integrations · Webhooks · Third-Party Services</td>
-  </tr>
-  <tr>
-    <td><b>Execution</b></td>
-    <td>Scheduled Jobs · Background Processing · Task Orchestration</td>
-  </tr>
-  <tr>
-    <td><b>Data Workflows</b></td>
-    <td>Data Pipelines · Data Processing · Transformation Workflows</td>
-  </tr>
-</table>
-
-### ☁️ Cloud Computing & Infrastructure
-
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Cloud</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=aws" alt="AWS" /><br/>
-      AWS
-    </td>
-  </tr>
-  <tr>
-    <td><b>Containers</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker" alt="Docker" /><br/>
-      Docker
-    </td>
-  </tr>
-  <tr>
-    <td><b>Operating Systems</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=linux" alt="Linux" /><br/>
-      Linux
-    </td>
-  </tr>
-  <tr>
-    <td><b>Deployment</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" /><br/>
-      Vercel · Cloud Deployment
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infrastructure</b></td>
-    <td>Hosting · Environment Configuration · Monitoring · Scalability · Infrastructure Fundamentals</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,vercel" />
+</p>
 
 ### 🚀 DevOps & CI/CD
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Version Control</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github" alt="Git and GitHub" /><br/>
-      Git · GitHub
-    </td>
-  </tr>
-  <tr>
-    <td><b>CI/CD</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" /><br/>
-      GitHub Actions
-    </td>
-  </tr>
-  <tr>
-    <td><b>Build & Release</b></td>
-    <td>Build Automation · Release Management · Deployment Pipelines</td>
-  </tr>
-  <tr>
-    <td><b>Workflows</b></td>
-    <td>Branching Strategies · Code Review · Environment Management · Production Deployment</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,bash" />
+</p>
 
-### 🧪 Testing & Quality Engineering
+### 🧪 Testing
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>Testing Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=jest,cypress" alt="Jest and Cypress" /><br/>
-      Jest · Cypress · Playwright
-    </td>
-  </tr>
-  <tr>
-    <td><b>Testing Methods</b></td>
-    <td>Unit · Integration · End-to-End · Regression · API Testing</td>
-  </tr>
-  <tr>
-    <td><b>Quality</b></td>
-    <td>Debugging · Code Quality · Performance Testing · Maintainability</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,cypress,postman" />
+</p>
 
-### 🔐 Security & Reliability
+### 🎨 Design & Development Tools
 
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Concepts</b></td>
-  </tr>
-  <tr>
-    <td><b>Authentication</b></td>
-    <td>Authentication · Authorization · Identity & Access</td>
-  </tr>
-  <tr>
-    <td><b>API Security</b></td>
-    <td>Input Validation · Access Control · Secure API Design</td>
-  </tr>
-  <tr>
-    <td><b>Application Security</b></td>
-    <td>Data Protection · Secrets Management · Dependency Security</td>
-  </tr>
-  <tr>
-    <td><b>Reliability</b></td>
-    <td>Error Handling · Defensive Programming · Application Resilience</td>
-  </tr>
-</table>
-
-### 🛠️ Developer Tools & Environment
-
-<table>
-  <tr>
-    <td width="28%" align="center"><b>Category</b></td>
-    <td width="72%" align="center"><b>Technologies</b></td>
-  </tr>
-  <tr>
-    <td><b>IDE & Editor</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" /><br/>
-      VS Code
-    </td>
-  </tr>
-  <tr>
-    <td><b>Terminal</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=linux,bash" alt="Linux and Bash" /><br/>
-      Linux · Bash · CLI
-    </td>
-  </tr>
-  <tr>
-    <td><b>API Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postman" alt="Postman" /><br/>
-      Postman
-    </td>
-  </tr>
-  <tr>
-    <td><b>Workflow</b></td>
-    <td>Code Review · Debugging · Collaboration · Developer Productivity · Tooling</td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,figma,photoshop,notion" />
+</p>
 
 ---
 
