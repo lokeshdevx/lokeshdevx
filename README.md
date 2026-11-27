@@ -38,73 +38,112 @@ My interests extend beyond traditional web development. I'm exploring the evolvi
 > I don't just focus on writing code. I focus on understanding problems, building solutions, and continuously evolving as an engineer.
 
 ---
+
 # ⚡ Technology & Development Ecosystem
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 Frontend & Web
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux" />
+
+</td>
+<td width="50%" valign="top">
 
 ### 📱 Mobile Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,expo,android,apple" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,expo,android,apple" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🖥️ Desktop Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tauri,electron,rust,windows,apple,linux" />
-</p>
+<img src="https://skillicons.dev/icons?i=tauri,electron,rust,windows,apple,linux" />
+
+</td>
+<td width="50%" valign="top">
 
 ### ⚙️ Backend & APIs
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,apollo" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,graphql,apollo" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🗄️ Databases & Storage
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
+
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 AI & Machine Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,opencv,pytorch,tensorflow" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,opencv,pytorch,tensorflow" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🧠 AI Agents & Automation
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,openai,githubactions" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,openai,githubactions" />
+
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ Cloud & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,vercel" />
-</p>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,vercel" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🚀 DevOps & CI/CD
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,bash" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,bash" />
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧪 Testing
 
-<p>
-  <img src="https://skillicons.dev/icons?i=jest,cypress,postman" />
-</p>
+<img src="https://skillicons.dev/icons?i=jest,cypress,postman" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🎨 Design & Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,figma,photoshop,notion" />
-</p>
+<img src="https://skillicons.dev/icons?i=vscode,figma,photoshop,notion" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🐧 Operating Systems
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,apple" />
+
+</td>
+</tr>
+</table>
 
 ---
 
